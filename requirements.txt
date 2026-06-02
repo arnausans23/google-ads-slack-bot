@@ -1,0 +1,6 @@
+anthropic>=0.42.0
+google-ads>=25.1.0
+slack-bolt>=1.21.0
+slack-sdk>=3.33.0
+PyYAML>=6.0
+protobuf>=5.29.0

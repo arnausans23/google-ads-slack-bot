@@ -1,0 +1,9 @@
+.aider*
+.env
+.env~
+.slack.env
+google-ads.yaml
+mccs.yaml
+__pycache__/
+get_token.py
+service-account.json

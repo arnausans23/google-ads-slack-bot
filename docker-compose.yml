@@ -1,0 +1,10 @@
+services:
+  slack-bot:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+      - .slack.env
+    volumes:
+      - ./google-ads.yaml:/app/google-ads.yaml:ro
+      - ./mccs.yaml:/app/mccs.yaml:ro
